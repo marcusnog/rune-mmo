@@ -1,0 +1,21 @@
+{
+  "name": "rune-rpg",
+  "version": "1.0.0",
+  "description": "MMO RPG clássico em pixel art",
+  "private": true,
+  "scripts": {
+    "generate-assets": "node scripts/generate-all-assets.js",
+    "download-assets": "node scripts/download-assets.js",
+    "setup": "node scripts/generate-all-assets.js && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "predev": "npx --yes kill-port 3000 5173 || exit 0",
+    "dev:clean": "npx kill-port 3000 5173 && npm run dev",
+    "check": "node scripts/check-server.js",
+    "server": "cd server && node --no-deprecation index.js",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "teste",
+      "password_hash": "$2b$10$b7jHvCCGa3CtZEnP6lIcXeT.QQaJTU8gXGBSUdK.kSbOtQiWqTDiO",
+      "created_at": "2026-03-07T03:29:16.286Z"
+    }
+  ],
+  "characters": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "name": "teste",
+      "race": "humano",
+      "class": "guerreiro",
+      "sprite_key": "player-guerreiro",
+      "hp": 130,
+      "max_hp": 130,
+      "mana": 25,
+      "max_mana": 25,
+      "inventory_json": "[]",
+      "map_id": "start",
+      "x": 253.52559999999116,
+      "y": 171.1354818782241,
+      "created_at": "2026-03-07T03:29:25.047Z",
+      "level": 1,
+      "xp": 121,
+      "gold": 174,
+      "quest_progress_json": "{}"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "name": "teste1",
+      "race": "humano",
+      "class": "guerreiro",
+      "sprite_key": "player-guerreiro",
+      "hp": 130,
+      "max_hp": 130,
+      "mana": 25,
+      "max_mana": 25,
+      "inventory_json": "[]",
+      "map_id": "start",
+      "x": 176,
+      "y": 176,
+      "created_at": "2026-03-07T03:29:30.756Z"
+    }
+  ],
+  "nextUserId": 2,
+  "nextCharId": 3
+}
